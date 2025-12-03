@@ -1,17 +1,9 @@
-1 - Criar a chave da api do chatgpt
-    1.1 - Acessar a plataforma da OpenAi: https://platform.openai.com/docs/overview e faça o login
-    1.2 - Acesse https://platform.openai.com/docs/api-reference/introduction
-    1.3 - Depois https://platform.openai.com/settings/organization/api-keys e gere uma chave de Api.
+📄 Gerador de Relatórios usando ChatGPT — Front-End
+📌 1. Visão Geral
 
-2 - Criar o token da api do whatsApp
-    2.1 - Acesse https://developers.facebook.com/apps/
-    2.2 - Siga o passo a passo de configuração da chave https://www.youtube.com/watch?v=Bmk_LvI9nkA
+Este projeto é uma aplicação front-end desenvolvida para gerar relatórios automáticos utilizando a API do ChatGPT. O usuário fornece informações básicas e o sistema retorna um relatório estruturado, claro e personalizável.
 
-3 - Criar a chave de app no gmail
-    3.1 - Acesse as configurações do gmail https://myaccount.google.com/
-    3.2 - Pesquise por password app e acesse https://myaccount.google.com/apppasswords
-    3.3 - Crie uma chave e salve ela
+Observações:
+No momento a aplicação está fora do ar por falta de créditos na OpenAI, mas as informações e construção da lógica pode ser encontrada no repositorio: https://github.com/RomuloLB28/projeto-relatorio-backend
 
-4 - Finalização
-    4.1 - Abra os repositorios e substitua as credenciais no backend
-    4.2 - Abra o terminal de ambos(front e back) e execute npm run
+Imagem:
