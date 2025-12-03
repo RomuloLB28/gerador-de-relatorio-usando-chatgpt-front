@@ -1,4 +1,4 @@
-📌 **1. Visão Geral**
+## 📌 1. Visão Geral
 
 Este projeto é uma aplicação front-end desenvolvida para gerar relatórios automáticos utilizando a API do ChatGPT. O usuário fornece informações básicas e o sistema retorna um relatório estruturado, claro e personalizável.
 
@@ -26,7 +26,7 @@ Imagem5: Exemplo do relatorio entregue no WhatsApp
 
 <img src="https://github.com/RomuloLB28/gerador-de-relatorio-usando-chatgpt-front/blob/master/src/images/exemplo_envio_relatorio.jpeg" width="450" />
 
-🎯 **2. Objetivos Principais**
+## 🎯 **2. Objetivos Principais**
 
 Automatizar a criação de relatórios.
 
@@ -37,7 +37,7 @@ Fornecer flexibilidade para ajustar texto antes de salvar.
 Criar um fluxo simples e intuitivo para qualquer usuário.
 
 
-🧰 **3. Tecnologias Utilizadas**
+## 🧰 **3. Tecnologias Utilizadas**
 
 React
 
@@ -45,14 +45,14 @@ Tailwind CSS
 
 API do ChatGPT
 
-**📁 4. Estrutura do Projeto**
+## **📁 4. Estrutura do Projeto**
 /app
 /components
 /services
 /styles
 /utils
 
-**🔄 5. Fluxo de Funcionamento**
+## **🔄 5. Fluxo de Funcionamento**
 
 O usuário anexa o arquivo pdf.
 
@@ -65,7 +65,7 @@ A API chama o ChatGPT e retorna o texto gerado.
 O relatório é enviado para o email e whatsApp cadastrado na aplicação
 
 
-**✨ 6. Funcionalidades Principais**
+## **✨ 6. Funcionalidades Principais**
 
 Geração automática de relatórios.
 
@@ -78,13 +78,19 @@ Botão de copiar texto.
 Interface clara e responsiva.
 
 
-**🚀 7. Como Rodar o Projeto**
+## **🚀 7. Como Rodar o Projeto**
 Na IDE abra o terminal e execute
+```bash
 git clone "https://github.com/RomuloLB28/gerador-de-relatorio-usando-chatgpt-front/"
+```
+```bash
 npm install
+```
+```bash
 npm run start
-
+```
 
 Acesse:
 http://localhost:3000
+
 
